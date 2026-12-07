@@ -1,0 +1,21 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Dependencies & Build outputs
+node_modules/
+dist/
+dist-ssr/
+backend/vendor/
+backend/public/build/
+backend/public/hot
